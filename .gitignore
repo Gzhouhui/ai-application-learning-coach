@@ -1,0 +1,31 @@
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secrets*
+
+# Python and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local build, downloads, and private artifacts
+work/
+outputs/
+raw/
+downloads/
+*.docx
+*.pdf
+*.mp4
+*.wav
+*.zip
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

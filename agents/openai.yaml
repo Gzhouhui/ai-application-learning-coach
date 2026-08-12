@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI 应用学习教练"
+  short_description: "RAG、Agent、FDE 项目与面试教练"
+  brand_color: "#0F766E"
+  default_prompt: "Use $ai-application-learning-coach to diagnose my gaps and build an acceptance-driven AI application learning plan."
+policy:
+  allow_implicit_invocation: true
